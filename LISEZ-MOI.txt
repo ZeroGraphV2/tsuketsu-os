@@ -1,0 +1,11 @@
+TSUKETSU OS - APK depuis le telephone (GitHub, 6 etapes)
+
+1. Dans l'appli Fichiers, appuie longtemps sur ce zip > Extraire.
+2. Sur github.com (navigateur du tel) : + > New repository > nom "tsuketsu-os" > Private > Create.
+3. Sur la page vide : lien "uploading an existing file" > selectionne TOUS les fichiers extraits (selection multiple) > Commit changes.
+4. Ouvre le fichier apk.yml > icone crayon > dans le nom du fichier, remplace "apk.yml" par ".github/workflows/apk.yml" > Commit changes.
+5. Onglet Actions : le build demarre tout seul (~8 min). Coche verte = fini.
+6. Onglet Code > Releases (a droite ou en bas) > dernier release > touche "app-debug.apk" > installe (autorise les sources inconnues).
+
+Si le build est rouge : ouvre l'etape en erreur et envoie-moi une capture.
+Pour mettre a jour l'app plus tard : remplace index.html dans le depot (crayon ou Upload), un nouvel APK se construit tout seul.

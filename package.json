@@ -1,0 +1,24 @@
+{
+  "name": "tsuketsu-os",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "cap add android && node native/patch-android.mjs && capacitor-assets generate --android && cap sync android",
+    "sync": "cap sync android",
+    "open": "cap open android",
+    "apk": "cd android && gradlew.bat assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/haptics": "^7.0.0",
+    "@capacitor/local-notifications": "^7.0.0",
+    "@capacitor/splash-screen": "^7.0.0",
+    "@capacitor/status-bar": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}
