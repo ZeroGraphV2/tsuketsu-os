@@ -1,0 +1,12 @@
+{
+  "appId": "com.tsuketsu.os",
+  "appName": "TSUKETSU OS",
+  "webDir": "www",
+  "backgroundColor": "#050507",
+  "server": { "androidScheme": "https", "cleartext": true },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#050507", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#050507" }
+  }
+}
