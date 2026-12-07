@@ -14,7 +14,7 @@ jobs:
       - name: Organiser le projet
         run: |
           mkdir -p www native assets
-          cp index.html www/index.html
+          cp index.html bg.webm www/
           cp patch-android.mjs ScreenTimePlugin.java native/
           cp icon.png splash.png assets/
       - run: npm install
